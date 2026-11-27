@@ -1,0 +1,507 @@
+{
+  "generated": "2026-11-27",
+  "note": "status=verify means not confirmed against the official source; check before relying on it.",
+  "events": [
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-09-02",
+      "title": "First day of school (Kindergarten half day)",
+      "type": "school-start",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-09-07",
+      "title": "No school \u2013 Labor Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-09-21",
+      "title": "No school \u2013 Yom Kippur",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-10-12",
+      "title": "No school \u2013 Columbus/Indigenous Peoples' Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-11-03",
+      "title": "No school \u2013 Superintendent's Conference Day",
+      "type": "closed",
+      "status": "verify"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-11-11",
+      "title": "No school \u2013 Veterans Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-11-25",
+      "title": "12:00 PM dismissal",
+      "type": "early-dismissal",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2026-11-26",
+      "title": "College closed \u2013 Thanksgiving",
+      "type": "closed",
+      "status": "confirmed",
+      "end": "2026-11-27"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-11-26",
+      "title": "Thanksgiving Recess",
+      "type": "closed",
+      "status": "confirmed",
+      "end": "2026-11-27"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2026-11-26",
+      "title": "NYSE closed \u2013 Thanksgiving Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2026-11-26",
+      "title": "Bond market closed \u2013 Thanksgiving Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2026-11-27",
+      "title": "NYSE early close 1:00 PM ET",
+      "type": "early-close",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2026-11-27",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2026-12-24",
+      "title": "College closed",
+      "type": "closed",
+      "status": "confirmed",
+      "end": "2026-12-25"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2026-12-24",
+      "title": "Holiday Recess (dates assumed)",
+      "type": "closed",
+      "status": "verify",
+      "end": "2027-01-01",
+      "note": "Exact dates not found; typical pattern"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2026-12-24",
+      "title": "NYSE early close 1:00 PM ET",
+      "type": "early-close",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2026-12-24",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2026-12-25",
+      "title": "NYSE closed \u2013 Christmas Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2026-12-25",
+      "title": "Bond market closed \u2013 Christmas Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2026-12-31",
+      "title": "College closed \u2013 New Year's",
+      "type": "closed",
+      "status": "confirmed",
+      "end": "2027-01-01"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2026-12-31",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-01-01",
+      "title": "NYSE closed \u2013 New Year's Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-01-01",
+      "title": "Bond market closed \u2013 New Year's Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-01-15",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "verify"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-01-18",
+      "title": "College closed \u2013 MLK Jr. Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2027-01-18",
+      "title": "No school \u2013 Martin Luther King Jr. Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-01-18",
+      "title": "NYSE closed \u2013 Martin Luther King Jr. Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-01-18",
+      "title": "Bond market closed \u2013 MLK Jr. Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-01-28",
+      "title": "Spring 2027 classes begin",
+      "type": "semester-start",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-02-12",
+      "title": "College closed \u2013 Lincoln's Birthday",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-02-12",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "verify"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-02-15",
+      "title": "College closed \u2013 Presidents' Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2027-02-15",
+      "title": "Mid-Winter Recess",
+      "type": "closed",
+      "status": "confirmed",
+      "end": "2027-02-19"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-02-15",
+      "title": "NYSE closed \u2013 Washington's Birthday",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-02-15",
+      "title": "Bond market closed \u2013 Presidents' Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-03-10",
+      "title": "No classes scheduled (Eid al-Fitr)",
+      "type": "no-classes",
+      "status": "verify"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2027-03-10",
+      "title": "No school \u2013 Superintendent's Conference Day / Eid al-Fitr",
+      "type": "closed",
+      "status": "verify"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2027-03-22",
+      "title": "Spring Recess",
+      "type": "closed",
+      "status": "verify",
+      "end": "2027-03-26",
+      "note": "Most sources; one aggregator says April"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-03-25",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-03-26",
+      "title": "NYSE closed \u2013 Good Friday",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-03-26",
+      "title": "Bond market closed \u2013 Good Friday",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-04-21",
+      "title": "Spring Recess \u2013 no classes",
+      "type": "no-classes",
+      "status": "confirmed",
+      "end": "2027-04-29"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-05-17",
+      "title": "No classes scheduled",
+      "type": "no-classes",
+      "status": "verify"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-05-28",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-05-31",
+      "title": "College closed \u2013 Memorial Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2027-05-31",
+      "title": "No school \u2013 Memorial Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-05-31",
+      "title": "NYSE closed \u2013 Memorial Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-05-31",
+      "title": "Bond market closed \u2013 Memorial Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-06-17",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "verify"
+    },
+    {
+      "calendar": "cuny",
+      "start": "2027-06-18",
+      "title": "College closed \u2013 Juneteenth",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2027-06-18",
+      "title": "No school \u2013 Juneteenth",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-06-18",
+      "title": "NYSE closed \u2013 Juneteenth (observed)",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-06-18",
+      "title": "Bond market closed \u2013 Juneteenth (observed)",
+      "type": "closed",
+      "status": "verify"
+    },
+    {
+      "calendar": "mamaroneck-ave-school",
+      "start": "2027-06-25",
+      "title": "Last day of school",
+      "type": "school-end",
+      "status": "verify",
+      "note": "One source says June 24"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-07-02",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "verify"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-07-05",
+      "title": "NYSE closed \u2013 Independence Day (observed)",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-07-05",
+      "title": "Bond market closed \u2013 Independence Day (observed)",
+      "type": "closed",
+      "status": "verify"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-09-03",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "verify"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-09-06",
+      "title": "NYSE closed \u2013 Labor Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-09-06",
+      "title": "Bond market closed \u2013 Labor Day",
+      "type": "closed",
+      "status": "verify"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-10-11",
+      "title": "Bond market closed \u2013 Columbus Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-11-11",
+      "title": "Bond market closed \u2013 Veterans Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-11-25",
+      "title": "NYSE closed \u2013 Thanksgiving Day",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-11-25",
+      "title": "Bond market closed \u2013 Thanksgiving Day",
+      "type": "closed",
+      "status": "verify"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-11-26",
+      "title": "NYSE early close 1:00 PM ET",
+      "type": "early-close",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-11-26",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "verify"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-12-23",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "verify"
+    },
+    {
+      "calendar": "nyse",
+      "start": "2027-12-24",
+      "title": "NYSE closed \u2013 Christmas Day (observed)",
+      "type": "closed",
+      "status": "confirmed"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-12-24",
+      "title": "Bond market closed \u2013 Christmas Day (observed)",
+      "type": "closed",
+      "status": "verify"
+    },
+    {
+      "calendar": "sifma",
+      "start": "2027-12-31",
+      "title": "Bond market early close 2:00 PM ET",
+      "type": "early-close",
+      "status": "verify"
+    }
+  ]
+}
