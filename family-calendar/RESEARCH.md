@@ -34,26 +34,35 @@ Official: https://www.mamkschools.org/calendar (district one-page calendar PDF)
 Not found: Rosh Hashanah (falls on a weekend in 2026), Lunar New Year, Good Friday/Passover,
 parent-conference days, MAS-specific elementary early dismissals.
 
-## 2. CUNY (2026-27) – university-wide pattern; campuses vary slightly
-Official: https://www.cuny.edu/academics/academic-calendars/
+## 2. CUNY – The City College of New York (CCNY), 2026-27
+Official: https://www.ccny.cuny.edu/registrar (Fall 2026 / Spring 2027 Academic Calendar PDFs)
 
 | Date | Event | Status |
 |---|---|---|
-| Nov 26–27, 2026 | College closed – Thanksgiving | ✅ |
+| Fri Aug 28, 2026 | Fall classes begin | ✅ |
+| Mon Sep 7 | College closed – Labor Day | ✅ |
+| Mon Sep 21 | No classes (Yom Kippur) | ✅ |
+| Mon Oct 12 | College closed – Columbus Day | ✅ |
+| Tue Oct 13 | Classes follow a Monday schedule | ✅ |
+| Wed Nov 25 | No classes (college open) | ✅ |
+| Thu–Fri Nov 26–27 | College closed – Thanksgiving | ✅ |
+| Mon Dec 14 | Last day of Fall classes | ✅ |
+| Tue Dec 15 – Mon Dec 21 | Fall final exams | ✅ |
 | Dec 24–25 | College closed | ✅ |
 | Dec 31 – Jan 1, 2027 | College closed | ✅ |
 | Mon Jan 18 | College closed – MLK Day | ✅ |
-| Thu Jan 28 | Spring 2027 classes begin | ✅ |
-| Fri Feb 12 | College closed – Lincoln's Birthday | ✅ |
-| Mon Feb 15 | College closed – Presidents' Day | ✅ |
-| Wed Mar 10 | No classes (Eid al-Fitr) | ⚠️ verify |
-| Wed Apr 21 – Thu Apr 29 | Spring Recess | ✅ |
-| Mon May 17 | No classes scheduled | ⚠️ verify |
+| Thu Jan 28 | Spring classes begin (Saturday classes Jan 30) | ✅ |
+| Fri Feb 12 | Lincoln's Birthday – closed CUNY-wide | ⚠️ verify for CCNY |
+| Mon Feb 15 | Presidents' Day – closed CUNY-wide | ⚠️ verify for CCNY |
+| Wed Apr 21 – Thu Apr 29 | Spring Recess (no classes, college open) | ✅ |
+| Mon May 17 | No classes (college open) | ✅ |
+| Thu May 20 | Last day of Spring classes | ✅ |
+| Fri May 21 – Thu May 27 | Spring final exams | ✅ |
 | Mon May 31 | College closed – Memorial Day | ✅ |
-| Fri Jun 18 | College closed – Juneteenth | ✅ |
+| Tue Jun 1 | End of Spring term / degree conferral | ✅ |
+| Fri–Sat Jun 18–19 | College closed – Juneteenth | ✅ |
 
-CUNY Law is different (starts Jan 19; spring break Mar 8–12). **Which CUNY college should
-the calendar follow?** Its registrar calendar would also give the last day of classes and finals.
+Commencement date not found yet. CCNY marks all calendars "subject to change".
 
 ## 3. NYSE (official 2026–2027 schedule)
 Official: https://www.nyse.com/markets/hours-calendars
