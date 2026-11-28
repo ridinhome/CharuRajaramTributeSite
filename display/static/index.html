@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Calendar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="month">
+    <header class="month-head">
+      <h1 id="month-title"></h1>
+      <ul class="legend">
+        <li class="k-family">Family</li>
+        <li class="k-mas">MAS</li>
+        <li class="k-ccny">CCNY</li>
+        <li class="k-nyse">NYSE</li>
+        <li class="k-bonds">Bonds</li>
+      </ul>
+    </header>
+    <div class="weekdays">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div id="grid" class="grid"></div>
+  </section>
+  <aside class="side">
+    <div class="clock">
+      <div id="time" class="time"></div>
+      <div id="date" class="date"></div>
+    </div>
+    <h2>Today</h2>
+    <ul id="today" class="agenda"></ul>
+    <h2>Coming up</h2>
+    <ul id="upcoming" class="agenda"></ul>
+    <footer id="status" class="status"></footer>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
